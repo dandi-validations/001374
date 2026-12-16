@@ -1,0 +1,242 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:46:53,173 [    INFO] Validating 210 files
+2026-12-16 02:47:02,333 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:02,677 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:03,023 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:03,319 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:03,392 [    INFO] [1/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiibaselineiiiAPV_ecephys.nwb: 1 issue
+2026-12-16 02:47:03,447 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:03,632 [    INFO] [2/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240619iii11iii52iii51iii22150aiiiday46iiiventraliiic57_ecephys.nwb: 1 issue
+2026-12-16 02:47:03,805 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:03,885 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:03,995 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:47:04,029 [    INFO] [3/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiAPViiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:04,341 [    INFO] [4/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:04,355 [    INFO] [5/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:04,612 [    INFO] [6/210] sub-001/sub-001_ses-20250502_obj-23137iiiKH2iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:04,864 [    INFO] [7/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240621iii16iii27iii39iiip001354iiiday69iiidorsaliiie14_ecephys.nwb: 1 issue
+2026-12-16 02:47:04,960 [    INFO] [8/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:06,298 [    INFO] [9/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:06,819 [    INFO] [10/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:07,133 [    INFO] [11/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:07,430 [    INFO] [12/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii12iii07iii14iii22194iii80iiiventraliiie14iiiGABAiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:47:07,600 [    INFO] [13/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiAPViiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:07,754 [    INFO] [14/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiBliiiAPV_ecephys.nwb: 1 issue
+2026-12-16 02:47:07,890 [    INFO] [15/210] sub-001/sub-001_ses-20250502_obj-23141iiic57bl6iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:08,092 [    INFO] [16/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiNBQXiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:47:09,228 [    INFO] [17/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:10,102 [    INFO] [18/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240506iii12iii02iii39iii22194iii24iiiventraliiie14_ecephys.nwb: 1 issue
+2026-12-16 02:47:10,129 [    INFO] [19/210] sub-001/sub-001_ses-20250502_obj-23215iiiC57BL7iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:10,358 [    INFO] [20/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:10,610 [    INFO] [21/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:10,721 [    INFO] [22/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:11,022 [    INFO] [23/210] sub-001/sub-001_ses-20250502_obj-23215iiiC57BL6iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:11,170 [    INFO] [24/210] sub-001/sub-001_ses-20250502_obj-23120iiikh2iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:12,380 [    INFO] [25/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:13,324 [    INFO] [26/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:13,486 [    INFO] [27/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiNBQXiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:47:13,558 [    INFO] [28/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:13,755 [    INFO] [29/210] sub-001/sub-001_ses-20250502_obj-23179iiiC57BL7iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:13,823 [    INFO] [30/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:14,044 [    INFO] [31/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:14,425 [    INFO] [32/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:15,478 [    INFO] [33/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:16,203 [    INFO] [34/210] sub-001/sub-001_ses-20250502_obj-23139iiikh2iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:16,580 [    INFO] [35/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:16,791 [    INFO] [36/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiigabazineiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:16,989 [    INFO] [37/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240504iii13iii17iii44iii20264iiiday22iiikh2iiidorsal_ecephys.nwb: 1 issue
+2026-12-16 02:47:17,015 [    INFO] [38/210] sub-001/sub-001_ses-20250502_obj-23178iiic57bl6iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:17,171 [    INFO] [39/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiNBQXiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:17,305 [    INFO] [40/210] sub-001/sub-001_ses-20250502_obj-23196iiiE14iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:18,467 [    INFO] [41/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:19,283 [    INFO] [42/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:19,668 [    INFO] [43/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiibliiigabaiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:19,777 [    INFO] [44/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:19,920 [    INFO] [45/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:20,214 [    INFO] [46/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:20,343 [    INFO] [47/210] sub-001/sub-001_ses-20250502_obj-23215iiiC57BL6iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:20,663 [    INFO] [48/210] sub-001/sub-001_ses-20250502_obj-23154iiiE14iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:21,690 [    INFO] [49/210] sub-001/sub-001_ses-20250502_obj-23178iiic57bl6iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:22,253 [    INFO] [50/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL6iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:22,787 [    INFO] [51/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:22,887 [    INFO] [52/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:23,031 [    INFO] [53/210] sub-001/sub-001_ses-20250502_obj-23178iiiE14iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:23,601 [    INFO] [54/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:23,893 [    INFO] [55/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:24,025 [    INFO] [56/210] sub-001/sub-001_ses-20250502_obj-23179iiic57bl6iiid28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:24,739 [    INFO] [57/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:25,911 [    INFO] [58/210] sub-001/sub-001_ses-20250502_obj-23124iiikh2iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:26,143 [    INFO] [59/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240506iii13iii00iii38iii22717iii24iiiDorsaliiikh2_ecephys.nwb: 1 issue
+2026-12-16 02:47:26,214 [    INFO] [60/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:26,243 [    INFO] [61/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240504iii12iii42iii01iii21985iiiday24iiiventraliiie14_ecephys.nwb: 1 issue
+2026-12-16 02:47:26,999 [    INFO] [62/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57BL6iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:27,040 [    INFO] [63/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiAPViiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:47:27,274 [    INFO] [64/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiidmsoiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:27,959 [    INFO] [65/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:29,103 [    INFO] [66/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:29,479 [    INFO] [67/210] sub-001/sub-001_ses-20250502_obj-23124iiikh2iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:29,625 [    INFO] [68/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:29,697 [    INFO] [69/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiBL_ecephys.nwb: 1 issue
+2026-12-16 02:47:30,406 [    INFO] [70/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:30,453 [    INFO] [71/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:30,575 [    INFO] [72/210] sub-001/sub-001_ses-20250502_obj-23178iiiC57BL6iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:30,983 [    INFO] [73/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240510iii11iii19iii56iii22717iii28iiidorsaiiikh2_ecephys.nwb: 1 issue
+2026-12-16 02:47:32,211 [    INFO] [74/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:32,532 [    INFO] [75/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240619iii12iii24iii17iii20174aiiiday46iiiventraliiic57_ecephys.nwb: 1 issue
+2026-12-16 02:47:32,882 [    INFO] [76/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:32,923 [    INFO] [77/210] sub-001/sub-001_ses-20250502_obj-23178iiiE14iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:33,789 [    INFO] [78/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiidmsoiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:47:33,975 [    INFO] [79/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:34,041 [    INFO] [80/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:34,220 [    INFO] [81/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240506iii12iii37iii20iii20402iii24iiidorsaliiie14_ecephys.nwb: 1 issue
+2026-12-16 02:47:35,397 [    INFO] [82/210] sub-001/sub-001_ses-20250502_obj-23139iiikh2iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:35,634 [    INFO] [83/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:36,132 [    INFO] [84/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii15iii50iii14iii22717iii80iiiventraliiikh2iiibaselineiiiAPV_ecephys.nwb: 1 issue
+2026-12-16 02:47:36,204 [    INFO] [85/210] sub-001/sub-001_ses-20250502_obj-23178iiiC57BL7iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:36,832 [    INFO] [86/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240619iii12iii53iii28iii23119aiiiday46iiiventraliiic57_ecephys.nwb: 1 issue
+2026-12-16 02:47:37,178 [    INFO] [87/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:37,226 [    INFO] [88/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:37,529 [    INFO] [89/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiBliiidopamine_ecephys.nwb: 1 issue
+2026-12-16 02:47:38,464 [    INFO] [90/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:38,710 [    INFO] [91/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL6iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:39,270 [    INFO] [92/210] sub-001/sub-001_ses-20250502_obj-23137iiiKH2iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:39,591 [    INFO] [93/210] sub-001/sub-001_ses-20250502_obj-23141iiic57bl6iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:40,056 [    INFO] [94/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:40,254 [    INFO] [95/210] sub-001/sub-001_ses-20250502_obj-23178iiiC57BL6iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:40,527 [    INFO] [96/210] sub-001/sub-001_ses-20250502_obj-22710iiikh2iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:40,881 [    INFO] [97/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:41,435 [    INFO] [98/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:42,008 [    INFO] [99/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57BL6iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:42,514 [    INFO] [100/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240621iii13iii37iii18iii20247iiiday69iiidorsaliiie14_ecephys.nwb: 1 issue
+2026-12-16 02:47:43,076 [    INFO] [101/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:43,261 [    INFO] [102/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:43,422 [    INFO] [103/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiibliiigaba_ecephys.nwb: 1 issue
+2026-12-16 02:47:43,980 [    INFO] [104/210] sub-001/sub-001_ses-20250502_obj-23156iiic57bl6iiid28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:44,141 [    INFO] [105/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:44,678 [    INFO] [106/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:45,105 [    INFO] [107/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:45,643 [    INFO] [108/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii15iii50iii14iii22717iii80iiiventraliiikh2iiiAPViiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:46,261 [    INFO] [109/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL6iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:46,558 [    INFO] [110/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:46,785 [    INFO] [111/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiBaselineiiiCCH_ecephys.nwb: 1 issue
+2026-12-16 02:47:47,142 [    INFO] [112/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:47,254 [    INFO] [113/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:48,293 [    INFO] [114/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:48,897 [    INFO] [115/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiBliiidopamineiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:49,040 [    INFO] [116/210] sub-001/sub-001_ses-20250502_obj-23178iiic57bl6iiid28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:49,565 [    INFO] [117/210] sub-001/sub-001_ses-20250502_obj-23178iiiE14iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:49,674 [    INFO] [118/210] sub-001/sub-001_ses-20250502_obj-23215iiiC57BL6iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:49,852 [    INFO] [119/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiGABAiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:50,123 [    INFO] [120/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:50,276 [    INFO] [121/210] sub-001/sub-001_ses-20250502_obj-23137iiiKH2iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:51,498 [    INFO] [122/210] sub-001/sub-001_ses-20250502_obj-23215iiiC57BL6iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:51,867 [    INFO] [123/210] sub-001/sub-001_ses-20250502_obj-23178iiiE14iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:52,407 [    INFO] [124/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:52,889 [    INFO] [125/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:52,894 [    INFO] [126/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:53,031 [    INFO] [127/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:53,272 [    INFO] [128/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240614iii16iii47iii27iii22717iiiday61iiiventraliiikh2_ecephys.nwb: 1 issue
+2026-12-16 02:47:53,499 [    INFO] [129/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:54,567 [    INFO] [130/210] sub-001/sub-001_ses-20250502_obj-22710iiikh2iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:54,994 [    INFO] [131/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:55,323 [    INFO] [132/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:56,063 [    INFO] [133/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii12iii07iii14iii22194iii80iiiventraliiie14iiibaseline_ecephys.nwb: 1 issue
+2026-12-16 02:47:56,177 [    INFO] [134/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiAPViiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:47:56,243 [    INFO] [135/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiNBQXiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:47:56,357 [    INFO] [136/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:56,635 [    INFO] [137/210] sub-001/sub-001_ses-20250502_obj-23156iiic57bl6iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:57,599 [    INFO] [138/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL6iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:58,016 [    INFO] [139/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:58,481 [    INFO] [140/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57BL6iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:59,339 [    INFO] [141/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL7iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:59,666 [    INFO] [142/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:59,694 [    INFO] [143/210] sub-001/sub-001_ses-20250502_obj-23137iiiKH2iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:47:59,744 [    INFO] [144/210] sub-001/sub-001_ses-20250502_obj-23187iiiC57iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:00,572 [    INFO] [145/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:00,866 [    INFO] [146/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL7iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:01,149 [    INFO] [147/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240506iii11iii59iii11iiiday24iiiventraliiikh2_ecephys.nwb: 1 issue
+2026-12-16 02:48:02,030 [    INFO] [148/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240504iii13iii26iii11iii21985iiiday22iiiventraliiie14_ecephys.nwb: 1 issue
+2026-12-16 02:48:02,318 [    INFO] [149/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57iiid45iii06iii18iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:03,092 [    INFO] [150/210] sub-001/sub-001_ses-20250502_obj-23139iiikh2iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:03,111 [    INFO] [151/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:03,376 [    INFO] [152/210] sub-001/sub-001_ses-20250502_obj-23215iiiC57BL6iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:03,690 [    INFO] [153/210] sub-001/sub-001_ses-20250502_obj-23215iiic57bl6iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:04,517 [    INFO] [154/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:04,641 [    INFO] [155/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL6iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:05,445 [    INFO] [156/210] sub-001/sub-001_ses-20250502_obj-23178iiiE14iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:05,472 [    INFO] [157/210] sub-001/sub-001_ses-20250502_obj-23141iiic57bl6iiid28iii5iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:06,446 [    INFO] [158/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240504iii12iii46iii26iii22717iiiday22iiidorsaliiikh2_ecephys.nwb: 1 issue
+2026-12-16 02:48:06,700 [    INFO] [159/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:06,875 [    INFO] [160/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:06,969 [    INFO] [161/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:07,998 [    INFO] [162/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:08,128 [    INFO] [163/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiCCHiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:48:08,663 [    INFO] [164/210] sub-001/sub-001_ses-20250502_obj-23137iiiKH2iiid55iii06iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:08,927 [    INFO] [165/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiBL_ecephys.nwb: 1 issue
+2026-12-16 02:48:09,437 [    INFO] [166/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:10,183 [    INFO] [167/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:10,245 [    INFO] [168/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:10,435 [    INFO] [169/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiCCHiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:48:11,477 [    INFO] [170/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57BL6iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:11,512 [    INFO] [171/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiCCHiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:48:11,836 [    INFO] [172/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:12,488 [    INFO] [173/210] sub-001/sub-001_ses-20250502_obj-23178iiiC57BL6iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:12,714 [    INFO] [174/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiCCHiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:48:13,375 [    INFO] [175/210] sub-001/sub-001_ses-20250502_obj-23137iiiKH2iiid52iii06iii25iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:13,786 [    INFO] [176/210] sub-001/sub-001_ses-20250502_obj-23137iiikh2iiid41iii06iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:14,069 [    INFO] [177/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiiGABAiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:48:14,918 [    INFO] [178/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiigabazineiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:48:15,147 [    INFO] [179/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:15,176 [    INFO] [180/210] sub-001/sub-001_ses-20250502_obj-23187iiiE14iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:15,998 [    INFO] [181/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240504iii12iii42iii01iii22064iiiday22iiiventral_ecephys.nwb: 1 issue
+2026-12-16 02:48:16,284 [    INFO] [182/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:16,511 [    INFO] [183/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid31iii5iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:17,303 [    INFO] [184/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:17,323 [    INFO] [185/210] sub-001/sub-001_ses-20250502_obj-23120iiiKH2iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:18,111 [    INFO] [186/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:18,677 [    INFO] [187/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii11iii55iii53iii20264iii80iiidorsaliiikh2iiibaseline_ecephys.nwb: 1 issue
+2026-12-16 02:48:18,766 [    INFO] [188/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii12iii07iii14iii22194iii80iiiventraliiie14iiiGABAiiiinc_ecephys.nwb: 1 issue
+2026-12-16 02:48:19,235 [    INFO] [189/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:19,736 [    INFO] [190/210] sub-001/sub-001_ses-20250502_obj-23156iiic57bl6iiid35iii5iii14iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:19,791 [    INFO] [191/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiibaselineiiidmso_ecephys.nwb: 1 issue
+2026-12-16 02:48:20,456 [    INFO] [192/210] sub-001/sub-001_ses-20250502_obj-23178iiiC57BL6iiid42iii5iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:20,579 [    INFO] [193/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240701iii12iii07iii14iii22194iii80iiiventraliiie14iiibaselineiiidopamine_ecephys.nwb: 1 issue
+2026-12-16 02:48:21,808 [    INFO] [194/210] sub-001/sub-001_ses-20250502_obj-23215iiic57bl6iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:21,987 [    INFO] [195/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:22,203 [    INFO] [196/210] sub-001/sub-001_ses-20250502_obj-23154iiiE14iiiD28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:22,327 [    INFO] [197/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid49iii5iii28iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:22,836 [    INFO] [198/210] sub-001/sub-001_ses-20250502_obj-23137iiiE14iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:22,966 [    INFO] [199/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240624iii11iii00iii36iii22097iiiday73iiidorsaliiikh2iiiBliiidopamineiiiinit_ecephys.nwb: 1 issue
+2026-12-16 02:48:23,573 [    INFO] [200/210] sub-001/sub-001_ses-20250502_obj-22710iiiKH2iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:23,697 [    INFO] [201/210] sub-001/sub-001_ses-20250502_obj-TJiiiaskediii0240402iii18iii52iii44iiipascaiii48iiicortexiii23129_ecephys.nwb: 1 issue
+2026-12-16 02:48:25,050 [    INFO] [202/210] sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid38iii6iii10iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:25,308 [    INFO] [203/210] sub-001/sub-001_ses-20250502_obj-23120iiiE14iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:25,464 [    INFO] [204/210] sub-001/sub-001_ses-20250502_obj-23156iiiC57BL6iiid52iii5iii31iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:25,963 [    INFO] [205/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240510iii11iii55iii52iii20264iii28iiiventraliiikh2_ecephys.nwb: 1 issue
+2026-12-16 02:48:26,053 [    INFO] [206/210] sub-001/sub-001_ses-20250502_obj-23141iiiC57iiid48iii06iii21iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:26,684 [    INFO] [207/210] sub-001/sub-001_ses-20250502_obj-23150iiiE14iiid45iii5iii24iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:26,840 [    INFO] [208/210] sub-001/sub-001_ses-20250502_obj-Traceiii20240625iii10iii39iii42iii22097iiiday74iiidorsaliiiKH2iiiBaselineiiigabazine_ecephys.nwb: 1 issue
+2026-12-16 02:48:27,374 [    INFO] [209/210] sub-001/sub-001_ses-20250502_obj-23215iiic57bl6iiid28iii05iii07iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:28,205 [    INFO] [210/210] sub-001/sub-001_ses-20250502_obj-23139iiiKH2iiid59iii07iii02iii2024iiidorsaliiipasca_ecephys.nwb: 1 issue
+2026-12-16 02:48:29,391 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 420
+By severity:
+  WARNING: 210
+  INFO: 210
+By validator:
+  dandi: 210
+  nwbinspector: 210
+By standard:
+  DANDI-LAYOUT: 210
+  N/A: 210
+2026-12-16 02:48:29,392 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.46.51Z-3970.log
+2026-12-16 02:48:29,999 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.48.29Z-50189.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
